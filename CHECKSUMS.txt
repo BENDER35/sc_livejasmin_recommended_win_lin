@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+d988b34ffddd1c08311f20bbd9361b289c865e537c61670978c604d93c584d9e  sc_livejasmin_recommended_win_lin_v1.0.0.zip
+dfa25c99268260cad50dd7dd4c9be2adc088a407a17c583a5987fa10aa2fea21  install_livejasmin_recommended.ps1
